@@ -1,0 +1,106 @@
+{
+  "project_info": {
+    "project_number": "602236918910",
+    "project_id": "interviewtaskhenil-d49ba",
+    "storage_bucket": "interviewtaskhenil-d49ba.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:602236918910:android:ef9c4604a4af180dae8c2f",
+        "android_client_info": {
+          "package_name": "com.example.interview_task_henil"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "602236918910-46vaa5q0im23j61e2s134psot9okj4dn.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.interview_task_henil",
+            "certificate_hash": "2a6c95fb4cc2fe0f578726f2b6c7d0803df6c180"
+          }
+        },
+        {
+          "client_id": "602236918910-n8ql9bn55nijkdbuonhtft3o3krmj850.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.interview_task_henil",
+            "certificate_hash": "393f8fba57217430d78a05d45e5c6bd2dc8c78e9"
+          }
+        },
+        {
+          "client_id": "602236918910-nfakve1js60sui73s6jvbgu2s7070hcn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhFYOPN-YiJvxph-6ZN2lMvOe-hfvEYIQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "602236918910-nfakve1js60sui73s6jvbgu2s7070hcn.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "602236918910-i4r3kn2t8khaastib0eha5qemur9b8bc.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.meetingApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:602236918910:android:69afb1f50210ffa3ae8c2f",
+        "android_client_info": {
+          "package_name": "com.example.meeting_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "602236918910-6fi4snaeg0u3dptmvvj530kghhgp3of2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.meeting_app",
+            "certificate_hash": "393f8fba57217430d78a05d45e5c6bd2dc8c78e9"
+          }
+        },
+        {
+          "client_id": "602236918910-nfakve1js60sui73s6jvbgu2s7070hcn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhFYOPN-YiJvxph-6ZN2lMvOe-hfvEYIQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "602236918910-nfakve1js60sui73s6jvbgu2s7070hcn.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "602236918910-i4r3kn2t8khaastib0eha5qemur9b8bc.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.meetingApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

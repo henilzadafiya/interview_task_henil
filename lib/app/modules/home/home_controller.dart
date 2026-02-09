@@ -21,6 +21,7 @@ class HomeController extends GetxController {
   late List<DateTime> allDates;
 
   String get userId => _authRepository.currentUser?.uid ?? '';
+  String get userName => _authRepository.currentUser?.displayName ?? '';
 
   @override
   void onInit() {

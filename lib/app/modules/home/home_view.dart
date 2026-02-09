@@ -15,7 +15,13 @@ class HomeView extends GetView<HomeController> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Meeting App'),
+        title: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            const Text('Meeting App'),
+            Text("@${controller.userName}"),
+          ],
+        ),
         centerTitle: false,
         actions: [
           if (kDebugMode)

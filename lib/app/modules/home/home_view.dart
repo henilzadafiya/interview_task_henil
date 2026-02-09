@@ -16,6 +16,7 @@ class HomeView extends GetView<HomeController> {
     return Scaffold(
       appBar: AppBar(
         title: const Text('Meeting App'),
+        centerTitle: false,
         actions: [
           if (kDebugMode)
             Obx(() {
